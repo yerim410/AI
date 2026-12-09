@@ -1,0 +1,10 @@
+{
+ "levels": {
+  "L1": 86.5,
+  "L2": 10.5,
+  "L3": 33.3,
+  "L4": 39.0,
+  "L5": 35.9
+ },
+ "policy": "/content/drive/MyDrive/AIApp/week11/my_policy_v3.onnx"
+}

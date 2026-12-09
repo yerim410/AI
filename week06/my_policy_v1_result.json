@@ -1,7 +1,7 @@
 {
  "student": "202412330_이예",
  "data": "v1",
- "best_val": 0.013697126543057953,
+ "best_val": 0.014339423598170078,
  "onnx": "/content/drive/MyDrive/AIApp/week06/my_policy_v1.onnx",
  "compare": [
   {
@@ -20,16 +20,16 @@
   },
   {
    "policy": "finetune",
-   "score": 87.948,
+   "score": 86.723,
    "completion": 1.0,
    "offtrack_rate": 0.0,
-   "mean_abs_d": 0.121
+   "mean_abs_d": 0.133
   }
  ],
  "failure_C": {
   "terminated": false,
-  "step": 1452,
-  "mean_abs_d_last30": 0.06933265539401401,
-  "kappa_at_end": -0.2
+  "step": 802,
+  "mean_abs_d_last30": 0.09428339503486313,
+  "kappa_at_end": 0.25
  }
 }

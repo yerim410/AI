@@ -1,0 +1,4 @@
+version,date,change,base_version,data,train,L1,L2,L3,L4,L5,latency_ms,seeds,episodes,onnx,note
+v_start,12/02,(시작) my_policy_w13.onnx,-,-,-,87.0,17.1,23.0,43.9,26.9,2.21,0,1,/content/drive/MyDrive/AIApp/week13/my_policy_w13.onnx,출발점
+v1_dr,12/02,"+밝기·노이즈 랜덤화 1.5k, 이어서 3ep",v_start,2897,BC 3ep,88.4,10.7,59.5,30.7,24.3,1.085,0,1,/content/drive/MyDrive/AIApp/week14/v1_dr.onnx,예시 실험
+v1_dr,12/02,"(확정 재평가) +밝기·노이즈 랜덤화 1.5k, 이어서 3ep",v_start,-,-,87.7,34.2,38.9,26.2,9.8,1.082,0/1/2,2,/content/drive/MyDrive/AIApp/week14/my_policy_best.onnx,확정
