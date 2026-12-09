@@ -1,0 +1,22 @@
+{
+ "policy": "/content/drive/MyDrive/AIApp/week13/my_policy_w13.onnx",
+ "check": {
+  "input_name": true,
+  "input_shape": true,
+  "output_name": true,
+  "batch_ok": true,
+  "finite": true,
+  "range": true,
+  "size_kb": 267.0,
+  "latency_p99_ms": 2.086,
+  "latency_ok": true,
+  "PASS": true
+ },
+ "levels": {
+  "L1": 86.9,
+  "L2": 17.1,
+  "L3": 25.5,
+  "L4": 43.9,
+  "L5": 27.2
+ }
+}
